@@ -1,0 +1,64 @@
+# STM32 项目 .gitignore
+
+# 编译输出
+build/
+Debug/
+Release/
+out/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# Keil MDK
+*.uvguix.*
+*.uvoptx
+JLinkLog.txt
+*.scvd
+*.uvprojx
+*.uvoptx
+*.uvguix.*
+RTE/
+Listings/
+Objects/
+*.Administrator
+
+# IAR
+*.ewp
+*.eww
+*.ewt
+settings/
+Debug/
+Release/
+
+# STM32CubeIDE
+.settings/
+Debug/
+Drivers/CMSIS/
+.cproject
+.project
+*.launch
+
+# STM32CubeMX
+*.ioc.bak
+
+# 临时文件
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# 编译中间文件
+*.d
+*.crf
+*.o.d
+*.dep
